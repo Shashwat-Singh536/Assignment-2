@@ -1,0 +1,145 @@
+state,year,pedestrian_fatalities
+Andhra Pradesh,2021,1346
+Andhra Pradesh,2022,1604
+Andhra Pradesh,2023,1645
+Andhra Pradesh,2024,1739
+Arunachal Pradesh,2021,2
+Arunachal Pradesh,2022,7
+Arunachal Pradesh,2023,1
+Arunachal Pradesh,2024,1
+Assam,2021,713
+Assam,2022,506
+Assam,2023,793
+Assam,2024,877
+Bihar,2021,2798
+Bihar,2022,3345
+Bihar,2023,3462
+Bihar,2024,4149
+Chhattisgarh,2021,701
+Chhattisgarh,2022,741
+Chhattisgarh,2023,942
+Chhattisgarh,2024,1018
+Goa,2021,36
+Goa,2022,51
+Goa,2023,44
+Goa,2024,42
+Gujarat,2021,1473
+Gujarat,2022,1568
+Gujarat,2023,1757
+Gujarat,2024,1747
+Haryana,2021,1233
+Haryana,2022,1231
+Haryana,2023,1386
+Haryana,2024,866
+Himachal Pradesh,2021,164
+Himachal Pradesh,2022,199
+Himachal Pradesh,2023,122
+Himachal Pradesh,2024,185
+Jharkhand,2021,496
+Jharkhand,2022,479
+Jharkhand,2023,718
+Jharkhand,2024,702
+Karnataka,2021,1680
+Karnataka,2022,2105
+Karnataka,2023,2418
+Karnataka,2024,2321
+Kerala,2021,818
+Kerala,2022,1158
+Kerala,2023,1147
+Kerala,2024,1058
+Madhya Pradesh,2021,1715
+Madhya Pradesh,2022,1672
+Madhya Pradesh,2023,1793
+Madhya Pradesh,2024,1928
+Maharashtra,2021,2677
+Maharashtra,2022,2894
+Maharashtra,2023,3110
+Maharashtra,2024,3344
+Manipur,2021,19
+Manipur,2022,32
+Manipur,2023,17
+Manipur,2024,20
+Meghalaya,2021,54
+Meghalaya,2022,42
+Meghalaya,2023,56
+Meghalaya,2024,58
+Mizoram,2021,6
+Mizoram,2022,9
+Mizoram,2023,17
+Mizoram,2024,20
+Nagaland,2021,12
+Nagaland,2022,10
+Nagaland,2023,19
+Nagaland,2024,9
+Odisha,2021,602
+Odisha,2022,800
+Odisha,2023,848
+Odisha,2024,735
+Punjab,2021,461
+Punjab,2022,608
+Punjab,2023,716
+Punjab,2024,746
+Rajasthan,2021,1291
+Rajasthan,2022,1745
+Rajasthan,2023,1878
+Rajasthan,2024,2042
+Sikkim,2021,4
+Sikkim,2022,9
+Sikkim,2023,12
+Sikkim,2024,7
+Tamil Nadu,2021,3647
+Tamil Nadu,2022,4427
+Tamil Nadu,2023,4577
+Tamil Nadu,2024,4712
+Telangana,2021,1310
+Telangana,2022,1458
+Telangana,2023,1554
+Telangana,2024,1586
+Tripura,2021,60
+Tripura,2022,81
+Tripura,2023,75
+Tripura,2024,75
+Uttarakhand,2021,193
+Uttarakhand,2022,290
+Uttarakhand,2023,223
+Uttarakhand,2024,303
+Uttar Pradesh,2021,1985
+Uttar Pradesh,2022,1959
+Uttar Pradesh,2023,2075
+Uttar Pradesh,2024,2131
+West Bengal,2021,2911
+West Bengal,2022,2938
+West Bengal,2023,2926
+West Bengal,2024,3241
+Andaman and Nicobar Islands,2021,9
+Andaman and Nicobar Islands,2022,3
+Andaman and Nicobar Islands,2023,10
+Andaman and Nicobar Islands,2024,8
+Chandigarh,2021,24
+Chandigarh,2022,23
+Chandigarh,2023,28
+Chandigarh,2024,28
+Dadra and Nagar Haveli and Daman and Diu,2021,29
+Dadra and Nagar Haveli and Daman and Diu,2022,21
+Dadra and Nagar Haveli and Daman and Diu,2023,29
+Dadra and Nagar Haveli and Daman and Diu,2024,24
+Delhi,2021,504
+Delhi,2022,629
+Delhi,2023,622
+Delhi,2024,584
+Jammu and Kashmir,2021,101
+Jammu and Kashmir,2022,131
+Jammu and Kashmir,2023,158
+Jammu and Kashmir,2024,144
+Ladakh,2021,1
+Ladakh,2022,4
+Ladakh,2023,1
+Ladakh,2024,4
+Lakshadweep,2021,0
+Lakshadweep,2022,0
+Lakshadweep,2023,0
+Lakshadweep,2024,0
+Puducherry,2021,49
+Puducherry,2022,46
+Puducherry,2023,42
+Puducherry,2024,72
